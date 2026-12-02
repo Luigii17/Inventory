@@ -21,20 +21,21 @@ Aplicación web full-stack para el control, registro y seguimiento de existencia
 
 ```bash
 git clone [https://github.com/TuUsuario/tu-repositorio-inventario.git](https://github.com/TuUsuario/tu-repositorio-inventario.git)
+```
 
 2. Instalar dependencias:
 
 ```bash 
 npm install
-
+```
 3. Configurar variables de entorno:
 
 ```bash
 npx prisma generate
-
+```
 4. Iniciar el servidor de desarrollo:
 
 ```bash
 npm run dev
-
+```
 Abrir en el navegador: http://localhost:3000
