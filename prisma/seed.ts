@@ -3,7 +3,7 @@ import pg from "pg";
 import { PrismaPg } from "@prisma/adapter-pg";
 
 const connectionString =
-  "postgresql://neondb_owner:npg_5C3lIhVGKWwq@ep-spring-sea-atdml89c-pooler.c-9.us-east-1.aws.neon.tech/neondb?sslmode=require";
+  "postgresql://neondb_owner:npg_UDE6Xzr0lVis@ep-spring-sea-atdml89c-pooler.c-9.us-east-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require";
 
 const pool = new pg.Pool({ connectionString });
 const adapter = new PrismaPg(pool);

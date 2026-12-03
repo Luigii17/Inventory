@@ -24,7 +24,7 @@ export default async function AddProductPage() {
 
         <div className="max-w-2xl">
           <div className="bg-white rounded-lg border border-gray-200 p-6">
-            <form action="" className="space-y-6" action={createProduct}>
+            <form action={createProduct} className="space-y-6">
               <div>
                 <label
                   htmlFor="name"
