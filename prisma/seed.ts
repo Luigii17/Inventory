@@ -2,9 +2,7 @@ import { PrismaClient } from "@prisma/client";
 import pg from "pg";
 import { PrismaPg } from "@prisma/adapter-pg";
 
-const connectionString =
-  "postgresql://neondb_owner:npg_UDE6Xzr0lVis@ep-spring-sea-atdml89c-pooler.c-9.us-east-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require";
-
+const connectionString = process.env.DATABASE_URL;
 const pool = new pg.Pool({ connectionString });
 const adapter = new PrismaPg(pool);
 
